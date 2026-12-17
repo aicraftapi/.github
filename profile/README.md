@@ -21,6 +21,10 @@ One OpenAI-compatible endpoint for 100+ models, reachable from mainland China an
 - [aicraft-api-samples](https://github.com/BX166/aicraft-api-samples) — minimal runnable examples (Chat Completions, streaming, OpenAI SDK).
 - [china-llm-gateway](https://github.com/BX166/china-llm-gateway) — notes on calling Chinese model APIs from outside China.
 
+## Partner: Sumeng Cloud
+
+We supply the model API layer for [Sumeng Cloud](https://sailleads.com/), an AI lead-generation workbench for foreign-trade teams (14-day trial, 5 seats, isolated data). Trade teams sign up through Sumeng Cloud's registration entry and call models through the same OpenAI-compatible endpoint. Background notes: [Sumeng Cloud × AICraft](https://aicraftapi.net/blog/sumeng-cloud-aicraft-2026-12.html).
+
 ## Contact
 
 - Support — support.int@aicraftapi.net
